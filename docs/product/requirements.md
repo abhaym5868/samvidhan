@@ -23,6 +23,9 @@ Explain legal changes, public notices, institutional functions, published budget
 ### FR-07 Optional AI assistant (future)
 Answers only from supported, current sources with linked citations. Show appropriate uncertainty and escalation to legal professionals, and never fabricate authority or procedure.
 
+### FR-08–FR-14 Proposed civic intelligence expansion
+See the [expansion specification](civic-intelligence-expansion.md) for detailed acceptance criteria and gates for the LLM assistant (FR-08), legal help (FR-09), Parliament Watch (FR-10), Government Watch (FR-11), civic news (FR-12), human rights and democracy learning (FR-13), and topic follow/alerts (FR-14). These supplement FR-06 and FR-07 and remain proposed, not implemented. Human consultation is contingent on qualified professional-conduct, privacy and security review; current-law and news coverage is explicitly limited to verified sources.
+
 ## Nonfunctional requirements
 - WCAG 2.2 AA target, keyboard/screen-reader support and inclusive reading levels.
 - Mobile-first, low-bandwidth performance; progressive enhancement.
