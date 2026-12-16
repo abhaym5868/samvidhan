@@ -1,6 +1,6 @@
 # Product Roadmap
 
-**Status:** Proposed roadmap. No delivery dates or implementation claims are implied.
+**Status:** Proposed roadmap. No delivery dates or implementation claims are implied. The [civic intelligence expansion](docs/product/civic-intelligence-expansion.md) details the proposed additional requirements and quality gates.
 
 ## Phase 0 — Foundation
 - Define mission, requirements, personas, jurisdictions and success measures.
@@ -18,6 +18,7 @@
 - Everyday rights guides with citations, jurisdiction and review dates.
 - English and Hindi initially; other languages contingent on review capacity.
 - Basic search, feedback/correction reporting, accessibility checks.
+- Curated human-rights learning, official legal-aid referrals, and initial verified Parliament Watch and Civic News cards (subject to source and reviewer capacity).
 
 **Exit criteria:** Representative pages validated by legal reviewers, meaningful accessibility tests, no unsourced critical claims.
 
@@ -31,15 +32,21 @@
 ## Phase 3 — Citizen services and verified updates
 - Curated schemes and eligibility guidance, official destination links.
 - State-specific directories, civic institutions, verified public consultations.
-- Versioned legal updates and optional reminders.
+- Versioned legal updates, bill timelines for both Houses, and optional user-controlled topic reminders.
+- Government Watch records for published scheme/policy/project milestones with documented status; scheduled permitted ingestion and editorial verification.
 
 ## Phase 4 — Source-grounded AI and advanced exploration
-- Retrieval-augmented answers that cite authoritative primary sources.
+- Provider-neutral LLM gateway and retrieval-augmented answers that cite authoritative current primary sources; assess model quality and privacy before selecting a provider.
 - Human evaluation for hallucinations, outdated law, state-specific errors and harmful advice.
 - Optional uploaded-document explanation with privacy controls.
 - Public budget/data explorers using provenance and coverage labels.
 
-## Phase 5 — Open-source and community
+## Phase 5 — Legal Connect and wider coverage (review-gated)
+- Consent-based pilot for verified professional referrals, only after professional-conduct, security and privacy review; keep official legal-aid routes available.
+- Evaluate appointment and private consultation workflows separately before implementation; no paid rankings or public case narratives.
+- Expand state/local and international legal, human-rights and democratic coverage within audited jurisdiction-specific sources and editorial capacity; label coverage gaps.
+
+## Phase 6 — Open-source and community
 - Select a code license and separate content/data licensing policy.
 - Define governance, maintainership, contributor review and translation QA.
 - Community contribution tooling and sustainable funding strategy.
