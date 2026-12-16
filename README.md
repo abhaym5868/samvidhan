@@ -31,7 +31,13 @@ We intend to provide **one navigable educational interface** that helps people f
 - Independent civic literacy, institutions and parliamentary process
 - Public datasets and transparency explorer (where verified data exists)
 - Multilingual, low-bandwidth, voice and accessible experiences
-- Optional, strictly source-grounded citizen AI with prominent uncertainty and human review
+- Source-grounded LLM assistant with clear citations, uncertainty and human legal-help referral
+- Verified legal-aid discovery and a later, review-gated advocate consultation pilot
+- Parliament Watch: Lok Sabha and Rajya Sabha bill timelines, debates and committee records
+- Government Watch: documented schemes, budgets, policy and project milestones
+- Civic News and Human Rights Academy: verified Indian and international developments, civic learning and optional topic alerts
+
+See the proposed [civic intelligence and legal access expansion](docs/product/civic-intelligence-expansion.md) for the detailed scope and release gates.
 
 See [feature catalogue](docs/product/feature-catalog.md), [product requirements](docs/product/requirements.md) and [roadmap](ROADMAP.md).
 
@@ -43,7 +49,7 @@ See [feature catalogue](docs/product/feature-catalog.md), [product requirements]
 - **Privacy by default:** Avoid collecting sensitive data; no public exposure of users' documents or complaints.
 - **Human checks:** AI must not invent statutes, judgments, filing routes, deadlines, eligibility or guaranteed outcomes.
 - **Inclusive:** Simple language, accessibility, translations reviewed by humans, mobile/low-bandwidth support.
-- **Open-source ready:** Open contributions planned, but the repository is private during initial preparation; license pending review.
+- **Open-source ready:** Open contributions planned; the repository is public, with license pending review.
 
 ## Where the project stands
 
